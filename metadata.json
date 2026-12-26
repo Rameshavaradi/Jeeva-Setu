@@ -1,0 +1,6 @@
+{
+  "name": "RakshaGrid AI",
+  "description": "Intelligent road safety and emergency response coordination platform connecting AI accident detection, location intelligence, hospitals, police, and guardians.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

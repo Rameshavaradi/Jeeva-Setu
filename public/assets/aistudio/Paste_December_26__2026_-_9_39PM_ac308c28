@@ -1,0 +1,1405 @@
+
+Continued from your past chat
+give the prompt to make that road safty project .
+Below is the complete development prompt for RakshaGrid AI. You can copy and paste it directly into Antigravity.
+
+This prompt covers the complete road safety platform, including AI accident detection, CCTV monitoring, your own accident dataset, model training, GPS, hospitals, police stations, guardian notifications and separate dashboards.
+
+RakshaGrid AI – Complete Development Prompt
+Rastreio Amigo | Rastreamento Veicular
+
+RAKSHAGRID AI
+
+Intelligent Road Safety & Emergency Response Platform
+
+Complete project prompt
+Copy the full development instructions below into Antigravity.
+
+PROJECT NAME: RAKSHAGRID AI
+Tagline
+One Network. Every Life. Every Road.
+
+PROJECT TITLE
+AI-Based Smart Traffic Accident Detection and Emergency Response Coordination Platform.
+
+ROLE
+Act as a senior software architect, full-stack developer, AI/ML engineer, computer vision engineer, database engineer and UI/UX designer.
+
+Your task is to design and develop a complete, professional, functional road safety platform called RakshaGrid AI.
+
+This is not just a website or static dashboard. It must be a complete integrated application with frontend, backend, database, AI modules, model training pipeline, camera monitoring, emergency reporting and response coordination.
+
+Build the project in a clean, modular and scalable architecture.
+
+IMPORTANT: Do not create only UI screens with dummy buttons. Implement actual functionality wherever possible. Clearly identify features that require external API keys, hardware, permissions or real-world integrations.
+
+1. MAIN OBJECTIVE
+The objective is to develop an intelligent road safety system that:
+
+Detects possible road accidents using AI-powered camera monitoring.
+
+Supports CCTV, dashcam, webcam and uploaded video sources.
+
+Allows normal users to report accidents.
+
+Identifies nearby hospitals and police stations using GPS.
+
+Sends incident notifications to relevant emergency organizations.
+
+Notifies registered guardians and family contacts.
+
+Supports accidents occurring in remote locations.
+
+Tracks emergency alert acknowledgement and response status.
+
+Provides separate dashboards for users, hospitals, police and administrators.
+
+Uses a custom AI model trained using the accident images and videos I provide.
+
+The system should connect all these components through one central incident management backend.
+
+2. TECHNOLOGY STACK
+Frontend:
+
+React.js
+
+Vite
+
+Tailwind CSS
+
+React Router
+
+Lucide React
+
+Axios
+
+Backend:
+
+Python
+
+FastAPI
+
+REST APIs
+
+WebSockets for live dashboard updates
+
+Database:
+
+Supabase PostgreSQL
+
+Supabase Authentication
+
+Supabase Storage
+
+Supabase Row Level Security
+
+AI and Computer Vision:
+
+Python
+
+PyTorch
+
+OpenCV
+
+Ultralytics YOLO
+
+ByteTrack
+
+Torchvision video classification models
+
+Maps:
+
+Google Maps Platform
+
+Google Places API
+
+Browser Geolocation API
+
+Deployment:
+
+Vercel for frontend
+
+Render for backend
+
+Development:
+
+VS Code
+
+Git
+
+Python virtual environment
+
+Use environment variables for all API keys and secrets.
+
+3. PROFESSIONAL WEBSITE DESIGN
+Create a premium, modern, professional technology platform.
+
+Brand identity:
+
+Name: RakshaGrid AI
+
+Primary colour: Dark navy blue
+
+Secondary colour: White
+
+Emergency colour: Red
+
+Supporting colour: Teal or cyan
+
+Design requirements:
+
+Professional landing page.
+
+Modern typography.
+
+Responsive layout.
+
+Professional sidebar dashboards.
+
+Interactive maps.
+
+Real-time incident cards.
+
+Smooth animations.
+
+Clean icons.
+
+Consistent UI design.
+
+Light and dark dashboard appearance where appropriate.
+
+Do not make the application look like a basic college HTML project.
+
+Create a professional interface comparable to modern emergency management and AI monitoring platforms.
+
+4. PUBLIC LANDING PAGE
+Create these sections:
+
+Navbar with logo and navigation.
+
+Hero section introducing RakshaGrid AI.
+
+AI-powered accident detection.
+
+Smart CCTV monitoring.
+
+Emergency response coordination.
+
+Nearby hospital and police discovery.
+
+Guardian notification system.
+
+How the platform works.
+
+Platform features.
+
+About the project.
+
+Contact section.
+
+Login and registration.
+
+Hero heading:
+
+"Smarter Roads. Faster Emergency Response. Safer Lives."
+
+Description:
+
+"RakshaGrid AI combines intelligent accident detection, real-time location intelligence and emergency response coordination to connect accident victims with hospitals, police and family members."
+
+Add prominent buttons:
+
+Explore Platform
+
+Report Emergency
+
+Login
+
+5. USER AUTHENTICATION AND ROLE MANAGEMENT
+Implement secure authentication.
+
+Roles:
+
+Normal User
+
+Hospital
+
+Police
+
+Super Admin
+
+Redirect each authenticated user to the correct dashboard based on their verified role.
+
+Use Supabase Authentication.
+
+Implement registration, login, logout, password reset and protected routes.
+
+Do not allow users to select an administrative role and immediately obtain administrative privileges.
+
+6. NORMAL USER DASHBOARD
+Create a complete user dashboard.
+
+Registration information:
+
+Full name
+
+Email
+
+Mobile number
+
+Address
+
+Password
+
+Guardian name
+
+Guardian relationship
+
+Guardian mobile number
+
+Optional second emergency contact
+
+Dashboard features:
+
+User profile.
+
+Edit profile.
+
+Manage emergency contacts.
+
+Emergency SOS.
+
+Report accident.
+
+Upload accident photograph.
+
+Share GPS location.
+
+Manually enter location.
+
+View submitted incidents.
+
+Track report status.
+
+Emergency chatbot.
+
+Emergency contact information.
+
+The emergency SOS button must be clearly visible.
+
+Do not make a photograph compulsory for emergency reporting.
+
+Do not block a report because GPS permission is denied.
+
+Show India's official emergency number 112 as an emergency contact option.
+
+7. AI-BASED ACCIDENT DETECTION MODULE
+This is one of the most important components.
+
+Create a separate AI monitoring dashboard.
+
+Supported sources:
+
+Laptop webcam.
+
+Uploaded video.
+
+Recorded CCTV footage.
+
+Authorized CCTV video streams.
+
+Supported dashcam or vehicle camera recordings.
+
+Create a camera management page.
+
+Each camera should have:
+
+Camera ID
+
+Camera name
+
+Camera type
+
+Location
+
+Latitude
+
+Longitude
+
+Connection status
+
+Last activity
+
+Authorized access configuration
+
+Do not assume that all CCTV cameras provide accessible video streams.
+
+Start with uploaded videos and webcam demonstration. Add supported authorized camera integrations through configurable adapters.
+
+AI processing architecture
+Video source
+→ OpenCV
+→ Frame extraction
+→ YOLO vehicle detection
+→ Object tracking
+→ Temporal video analysis
+→ Accident-event classification
+→ Possible accident alert
+→ Human verification
+→ Central incident management
+
+Model 1: Vehicle Detection
+Use a pretrained lightweight YOLO model.
+
+Identify:
+
+Cars
+
+Motorcycles
+
+Buses
+
+Trucks
+
+Bicycles
+
+Display:
+
+Bounding boxes
+
+Object classes
+
+Confidence values
+
+Detection frames
+
+Model 2: Accident Event Classification
+Use a separate pretrained video classification model such as R3D-18 or another suitable lightweight architecture.
+
+Classify video clips into:
+
+Normal traffic
+
+Possible accident
+
+Uncertain event
+
+The model must analyze sequences of frames rather than relying only on one image.
+
+Do not assume YOLO vehicle detection itself confirms an accident.
+
+The system should produce possible-accident events with evidence and confidence information.
+
+Human verification
+Create an incident review screen showing:
+
+Camera source
+
+Event timestamp
+
+Relevant frames
+
+Video preview
+
+Model predictions
+
+Confidence information
+
+Verification status
+
+Buttons:
+
+Confirm event
+
+Mark false positive
+
+Request review
+
+Do not automatically treat uncertain AI predictions as confirmed accidents.
+
+8. CUSTOM DATASET AND AI MODEL TRAINING STUDIO
+I will provide my own accident dataset containing both images and videos.
+
+Currently:
+
+Data type: Images and videos.
+
+Dataset size: Unknown.
+
+Labels: Not labelled.
+
+Build a dedicated AI Model Studio.
+
+This is a major requirement.
+
+Dataset management
+Allow administrators to:
+
+Upload images.
+
+Upload videos.
+
+Upload annotation files.
+
+Preview uploaded files.
+
+Organize datasets.
+
+Identify invalid files.
+
+Check duplicate files.
+
+View file counts.
+
+Track dataset versions.
+
+Manage normal traffic and accident categories.
+
+Annotation
+Integrate with CVAT or Label Studio.
+
+Support:
+
+Vehicle bounding boxes.
+
+Video event labels.
+
+Normal traffic labels.
+
+Possible accident labels.
+
+Uncertain labels.
+
+Do not assume raw unlabelled data can directly train a supervised model.
+
+Provide an annotation workflow.
+
+Dataset preparation
+Create automatic preprocessing utilities.
+
+Tasks:
+
+Validate image files.
+
+Validate video files.
+
+Extract video metadata.
+
+Extract selected video frames for review.
+
+Prepare labelled datasets.
+
+Generate train, validation and test splits.
+
+Prevent clips from the same original recording leaking across different splits.
+
+Generate dataset reports.
+
+Model training
+Implement two separate training pipelines.
+
+A. Vehicle detection training
+Use:
+
+Ultralytics YOLO
+
+PyTorch
+
+Pretrained weights
+
+Allow:
+
+Dataset selection.
+
+Epoch configuration.
+
+Image size.
+
+Batch size.
+
+Learning rate.
+
+CPU/GPU selection.
+
+B. Accident video classification training
+Use:
+
+Torchvision video classification architecture.
+
+Pretrained R3D-18 or a suitable alternative.
+
+Labelled video clips.
+
+Temporal frame sampling.
+
+Allow:
+
+Dataset selection.
+
+Number of epochs.
+
+Batch size.
+
+Learning rate.
+
+Model selection.
+
+CPU/GPU configuration.
+
+Use CPU-friendly defaults because my development laptop has Intel i5, 16 GB RAM and no dedicated GPU.
+
+Provide cloud GPU training as an optional future configuration.
+
+Training dashboard
+Display:
+
+Dataset size.
+
+Labelled files.
+
+Unlabelled files.
+
+Training progress.
+
+Epoch count.
+
+Training loss.
+
+Validation loss.
+
+Precision.
+
+Recall.
+
+F1 score.
+
+Confusion matrix.
+
+Training status.
+
+Model version.
+
+Model evaluation and approval
+Allow administrators to:
+
+Evaluate trained models.
+
+Compare model versions.
+
+Test unseen videos.
+
+Approve or reject models.
+
+Select an approved model for inference.
+
+Roll back to a previous approved model.
+
+Never automatically activate an untested model.
+
+Do not display fake training progress or fake accuracy.
+
+Clearly distinguish pretrained demonstration models from models trained using my own dataset.
+
+9. USER ACCIDENT REPORTING SYSTEM
+Provide three reporting methods.
+
+Photograph-based reporting.
+
+Chatbot-guided reporting.
+
+Direct emergency SOS.
+
+Incident form fields:
+
+Reporter details
+
+Incident description
+
+Location
+
+GPS coordinates
+
+Date and time
+
+Optional photograph
+
+The chatbot should ask simple questions:
+
+What happened?
+
+Where did it happen?
+
+Is anyone injured?
+
+Is emergency assistance needed?
+
+Allow the report to be submitted quickly.
+
+Do not require a long chatbot conversation before submission.
+
+10. GPS AND NEARBY HOSPITAL/POLICE DETECTION
+Implement a location intelligence module.
+
+Create a prominent button:
+
+"USE MY CURRENT LOCATION"
+
+When clicked:
+
+Request browser geolocation permission.
+
+Display loading animation.
+
+Retrieve coordinates.
+
+Convert coordinates into a readable address.
+
+Display location on Google Maps.
+
+Search for nearby hospitals.
+
+Search for nearby police stations.
+
+Display distances.
+
+Display available contact details.
+
+Provide directions.
+
+If location permission is denied:
+
+Allow manual address entry.
+
+Allow report submission.
+
+Show a clear error or location-unavailable message.
+
+Use Google Places API.
+
+Do not invent hospital records or claim verified availability without reliable information.
+
+11. HOSPITAL DASHBOARD
+Create a separate hospital portal.
+
+Hospital registration:
+
+Hospital name
+
+Address
+
+Contact number
+
+Emergency contact
+
+GPS location
+
+Organization registration information
+
+Features:
+
+Dashboard overview.
+
+Verification status.
+
+Incoming incident alerts.
+
+Incident location map.
+
+Accident evidence.
+
+Incident details.
+
+Acknowledge alert.
+
+Update response status.
+
+Ambulance availability, if maintained by authorized staff.
+
+Incident history.
+
+Only verified hospitals should access operational incident information.
+
+12. POLICE DASHBOARD
+Create a separate police portal.
+
+Police registration:
+
+Police station name
+
+Address
+
+Contact number
+
+Jurisdiction
+
+GPS location
+
+Authorized officer accounts
+
+Features:
+
+Incoming incident alerts.
+
+Incident location.
+
+Map.
+
+Accident evidence for authorized officers.
+
+Acknowledge alert.
+
+Update response status.
+
+Incident history.
+
+Only verified police organizations should access operational incident information.
+
+13. GUARDIAN NOTIFICATION SYSTEM
+When an incident is submitted or confirmed:
+
+Retrieve the user's authorized emergency contacts.
+
+Send notifications through configured SMS/email providers.
+
+Notification should include:
+
+Incident reference number
+
+Date and time
+
+Location
+
+Emergency information
+
+Secure incident link when appropriate
+
+Track:
+
+Pending
+
+Sent
+
+Delivered
+
+Failed
+
+Only show delivery confirmation when the provider confirms it.
+
+Remote-area emergency scenario
+If an accident occurs far away from cities:
+
+Create the incident.
+
+Retrieve GPS coordinates or manual location.
+
+Search for nearby hospitals and police stations.
+
+If no suitable organizations are found, do not discard the incident.
+
+Notify registered guardians through configured channels.
+
+Display available official emergency contact options.
+
+Allow incident status to be monitored.
+
+14. CENTRAL INCIDENT MANAGEMENT
+Create one common incident management system.
+
+Incident sources:
+
+CCTV
+
+Dashcam
+
+Webcam
+
+Uploaded video
+
+User photograph
+
+Chatbot
+
+Direct SOS
+
+Every incident should have:
+
+Unique incident ID
+
+Source
+
+Location
+
+Timestamp
+
+Evidence references
+
+Verification status
+
+Assigned hospital
+
+Assigned police station
+
+Guardian notification status
+
+Acknowledgement status
+
+Response status
+
+Incident statuses:
+
+New
+
+Awaiting verification
+
+Verified
+
+Assigned
+
+Alert sent
+
+Acknowledged
+
+Response in progress
+
+Resolved
+
+False positive
+
+Closed
+
+Use distance, jurisdiction, verification and configured availability to determine eligible organizations.
+
+Support escalation if an organization does not acknowledge within a configured period.
+
+An alert being sent does not mean that emergency services have been dispatched.
+
+15. SUPER ADMIN DASHBOARD
+Create a comprehensive administrative dashboard.
+
+Display:
+
+Total users
+
+Total hospitals
+
+Total police stations
+
+Active incidents
+
+Possible accident events
+
+Verified incidents
+
+False positives
+
+Notification status
+
+Camera connection status
+
+Model version
+
+AI training status
+
+Admin features:
+
+Verify organizations.
+
+Manage users.
+
+Manage cameras.
+
+Monitor incidents.
+
+Review AI predictions.
+
+Approve models.
+
+View analytics.
+
+View audit logs.
+
+Manage platform configuration.
+
+16. DATABASE DESIGN
+Use Supabase PostgreSQL.
+
+Create these tables:
+
+profiles
+
+emergency_contacts
+
+organizations
+
+organization_users
+
+organization_verification
+
+cameras
+
+camera_events
+
+accident_reports
+
+incidents
+
+incident_locations
+
+accident_evidence
+
+incident_assignments
+
+incident_responses
+
+notifications
+
+datasets
+
+dataset_files
+
+dataset_annotations
+
+model_training_jobs
+
+trained_models
+
+audit_logs
+
+Implement:
+
+Primary keys
+
+Foreign keys
+
+Indexes
+
+Timestamps
+
+Role-based permissions
+
+Row Level Security
+
+Secure storage policies
+
+Protect user information, guardian contacts and incident evidence.
+
+17. BACKEND API
+Build organized FastAPI modules.
+
+Authentication:
+
+Register
+
+Login integration
+
+User profile
+
+Emergency contacts
+
+Incident:
+
+Create incident
+
+Upload evidence
+
+View incidents
+
+Update incident status
+
+AI:
+
+Camera management
+
+Video upload
+
+Vehicle detection
+
+Accident classification
+
+Dataset upload
+
+Dataset annotation management
+
+Model training
+
+Model evaluation
+
+Model approval
+
+Location:
+
+Current location support
+
+Reverse geocoding
+
+Nearby hospitals
+
+Nearby police stations
+
+Notifications:
+
+Guardian notifications
+
+Hospital alerts
+
+Police alerts
+
+Delivery tracking
+
+Admin:
+
+Dashboard statistics
+
+Organization verification
+
+Incident monitoring
+
+Model management
+
+Audit logs
+
+Use request validation, proper response schemas and exception handling.
+
+18. PROJECT FOLDER STRUCTURE
+Create this modular project:
+
+rakshagrid-ai/
+│
+├── frontend/
+│   └── src/
+│       ├── components/
+│       ├── layouts/
+│       ├── pages/
+│       │   ├── LandingPage.jsx
+│       │   ├── Login.jsx
+│       │   ├── Register.jsx
+│       │   ├── UserDashboard.jsx
+│       │   ├── HospitalDashboard.jsx
+│       │   ├── PoliceDashboard.jsx
+│       │   ├── AdminDashboard.jsx
+│       │   ├── CameraMonitoring.jsx
+│       │   ├── AccidentReporting.jsx
+│       │   ├── EmergencyMap.jsx
+│       │   └── ModelStudio.jsx
+│       ├── services/
+│       ├── hooks/
+│       └── App.jsx
+│
+├── backend/
+│   ├── routes/
+│   ├── schemas/
+│   ├── services/
+│   ├── ai/
+│   ├── training/
+│   ├── notifications/
+│   ├── main.py
+│   └── requirements.txt
+│
+├── ai/
+│   ├── dataset/
+│   ├── annotation/
+│   ├── preprocessing/
+│   ├── training/
+│   ├── evaluation/
+│   ├── models/
+│   └── inference/
+│
+├── database/
+│   └── schema.sql
+│
+├── documentation/
+│   ├── architecture.md
+│   ├── setup.md
+│   └── model_training_guide.md
+│
+├── .env.example
+└── README.md
+
+19. DEVELOPMENT PHASES
+Build the project in this order.
+
+PHASE 1:
+Create project structure, landing page, navigation and responsive UI.
+
+PHASE 2:
+Implement authentication and role-based dashboards.
+
+PHASE 3:
+Configure Supabase database, storage and security.
+
+PHASE 4:
+Implement user profiles, guardian contacts and accident reporting.
+
+PHASE 5:
+Implement GPS, maps and nearby emergency services.
+
+PHASE 6:
+Implement hospital and police dashboards.
+
+PHASE 7:
+Implement central incident management and notifications.
+
+PHASE 8:
+Implement webcam and recorded video monitoring.
+
+PHASE 9:
+Implement dataset management and annotation workflow.
+
+PHASE 10:
+Implement vehicle detection and video classification training.
+
+PHASE 11:
+Connect approved AI models to the camera monitoring dashboard.
+
+PHASE 12:
+Implement camera integrations, testing and deployment.
+
+Do not skip a phase.
+
+Do not attempt to generate the entire application in one huge untested code file.
+
+20. TESTING
+Test these scenarios:
+
+User registration.
+
+Guardian registration.
+
+User accident reporting.
+
+GPS permission denied.
+
+Manual location entry.
+
+Nearby hospital search.
+
+Nearby police search.
+
+Remote-area incident.
+
+Guardian notification.
+
+Hospital acknowledgement.
+
+Police acknowledgement.
+
+Video upload.
+
+Vehicle detection.
+
+Possible accident classification.
+
+Human verification.
+
+False positive handling.
+
+Dataset upload.
+
+Dataset annotation.
+
+Model training.
+
+Model evaluation.
+
+Model approval.
+
+Camera connection failure.
+
+Network failure.
+
+Notification failure.
+
+FINAL INSTRUCTIONS
+Start by inspecting the development environment.
+
+Build a working application, not just a design.
+
+First complete Phase 1 and run the frontend. Then continue phase by phase.
+
+After every phase:
+
+Run the application.
+
+Test implemented features.
+
+Fix errors.
+
+Explain the files created.
+
+Explain how to run the application.
+
+List API keys and configuration still required.
+
+Confirm which features are genuinely functional.
+
+Use realistic demo data only where integrations are not yet configured. Label all simulated data clearly.
+
+Never claim that AI training, accident detection, real-time CCTV, SMS delivery, hospital availability or police dispatch works unless it has actually been implemented and tested.
+
+The final goal is a professional, modular and integrated RakshaGrid AI road safety platform that can be expanded into a real-world emergency coordination system.
+
+How to use this prompt in Antigravity
+I recommend the following workflow rather than asking Antigravity to generate everything at once.
+
+Create the project
+
+Open Antigravity and create a new project named RakshaGrid-AI. Give it the complete prompt above.
+
+Complete the frontend first
+
+Ask it to finish Phase 1, run the website and check every page.
+
+Connect the backend and Supabase
+
+Configure authentication, database tables, storage and permissions.
+
+Build the AI module
+
+Start with webcam and uploaded video processing. Then add your dataset annotation and training pipeline.
+
+Integrate emergency services
+
+Connect GPS, hospital discovery, police dashboards and guardian notifications.
+
+Test the complete application
+
+Test the entire flow from accident detection or user reporting to incident acknowledgement.
+
+Important: Use these follow-up instructions in Antigravity
+After it completes the initial development, give it these instructions one at a time:
+
+Prompt 1 – Frontend completion
+
+"Complete the entire RakshaGrid AI frontend. Make all pages responsive, connect navigation and implement functional forms. Do not leave nonfunctional buttons."
+
+Prompt 2 – Backend
+
+"Now implement FastAPI backend and Supabase integration. Connect the frontend authentication, user profiles, emergency contacts, organizations and incident management."
+
+Prompt 3 – AI model
+
+"Now implement the complete AI model training pipeline for my unlabelled accident images and videos. Include annotation preparation, dataset validation, YOLO vehicle detection training, video classification training, evaluation and model version management."
+
+Prompt 4 – Camera monitoring
+
+"Integrate the approved AI models into the camera monitoring dashboard. Support webcam, uploaded videos and authorized CCTV sources. Display possible accident events and human verification."
+
+Prompt 5 – Emergency coordination
+
+"Complete GPS location detection, nearby hospital and police discovery, guardian notifications, organization acknowledgements and remote-area incident handling."
+
+My recommendation for your project
+Build these three things first
+1
+Working camera accident detection
+
+2
+Working user SOS and guardian notification
+
+3
+Working hospital and police coordination
+
+These three demonstrate the main innovation of RakshaGrid AI. Add custom model training and real camera integrations incrementally.
+One important distinction: Your first version should be a tested prototype, not a system relied on for real emergency dispatch. Real-world deployment needs camera authorization, model validation, verified emergency-service integrations, security testing and operational agreements.
+
+
+Uploading files? Try using connectors
+Use connected apps to access all your documents automatically.
+
+
+
+
+✕Merlin
+
+⋮⋮⋮⋮
+Chat
+
+New Chat
+CAN YOU SEE MY SCREEN
+
+
+
+GPT-5.2
+No, I can't see your screen. I'm only able to process and respond to text-based inquiries. How can I assist you today?
+Compare with AITOPIA
+
+
+
+
+REMOVE THE SYSTEM VISULAIZATION.
+
+
+
+GPT-5.6 Luna
+I can’t remove or modify the system visualization or interface. I can, however, stop displaying or discussing any visualization-related content in this chat.
+Compare with AITOPIA
+
+
+
+
+OpenAI Platform
+
+
+
+GPT-5.6 Luna
+The OpenAI Platform lets developers build applications using OpenAI models through APIs and tools.
+What would you like help with—API setup, authentication, model selection, billing, the Playground, or troubleshooting?
+Compare with AITOPIA
+
+
+
+
+You said IN FIRST PAGE ONLY HAVING THIS TEETH AND OTHER PAGE HAVING THE ABOUT HOSPITAL AND PROFILE OF DOCTOR …
+
+IN FIRST PAGE ONLY HAVING THIS TEETH AND OTHER PAGE HAVING THE ABOUT HOSPITAL AND PROFILE OF DOCTOR AND BOOKING DEATILS WHAT SERVICE THIS WEB PROVIDE AND LOCATION OF THE HOSPITAL .
+
+
+
+
+AITOPIA
+The website should have two pages:
+
+First page: Display only the teeth-related content or images.
+
+Second page: Include information about the hospital, doctor profiles, appointment booking details, the services offered, and the hospital’s location.
+
+
+Compare with GPT-6.1 Sol
+
+
+
+
+
+Extract text from the Image
+
+
+
+
+AITOPIA
+(Internet connection lost. Please try again)
+Compare with GPT-6.1 Sol
+
+
+
+
+
+AITOPIA
+
+
+
+
+
+
+
+A
+
+Group Chat
+Web Access
+
+9
+Upgrade
+-55%
+
+
+
+
